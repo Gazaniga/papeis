@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #c7d7e3;
+  color: #1182a5;
+  font-weight: bold;
+  font-size: x-large;
+}
+
+.dividendo {
+  display: flex;
+  height: 100vh;
+  /* 100% da altura da tela */
+  width: 100vw;
+  /* 100% da largura da tela */
+}
+
+.dividendo iframe {
+  flex: 1;
+  /* Ocupa igualmente o espaço disponível */
+  border: 1px solid #ccc;
+}
+
+#inputContainer {
+  display: flex;
+  margin: 20px 0px;
+  gap: 20px;
+  align-items: center;
+}
+
+#inputContainer div {
+  margin: 0px 10px;
+  flex: 1;
+  gap: 10px;
+  align-items: center;
+}
+
+#inputContainer a {
+  text-decoration: none;
+  color: white;
+}
+
+input {
+  border: 1px solid #ccc;
+  padding: 5px;
+  border-radius: 3px;
+}
+
+button {
+  color: white;
+  background-color: #1182a5;
+  cursor: pointer;
+  border: none;
+  border-radius: 3px;
+  padding: 5px 10px;
+}
+
+#iframesContainer {
+  display: flex;
+  height: 100vh;
+  /* 100% da altura da tela */
+  width: 100vw;
+  /* 100% da largura da tela */
+}
+
+#iframesContainer iframe {
+  flex: 1;
+  /* Divide o espaço igualmente entre os 3 iframes */
+  border: 1px solid #ccc;
+}
+
+#suggestions {
+  border: 1px solid #ccc;
+  max-height: 150px;
+  overflow-y: auto;
+  background-color: white;
+  position: absolute;
+  width: calc(100% - 20px);
+  display: none;
+  z-index: 10;
+}
+
+.tradingview-widget-container {
+  width: 100%;
+  height: 100vh;
+}
